@@ -1,0 +1,2 @@
+Model,Batch Size,Latency per Flow (ms),Throughput (flows/s),Memory Delta (MB)
+improved_encrypted_c2_model.joblib,256,0.1922,5203.51,0.32

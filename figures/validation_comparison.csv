@@ -1,0 +1,4 @@
+Approach,Method,Accuracy,Precision,Recall,F1,FPR,Dataset,Purpose
+Simulation,TLS overhead added,96.33%,96.33%,96.33%,96.33%,3.67%,"1,362 flows (balanced)",Proves encryption-agnostic
+Original PCAP,Direct test (mismatch),59.35%,N/A,59.35%,N/A,N/A,"8,159 C2 flows",Identifies problem
+Improved PCAP,Matched distribution,99.41%,99.41%,99.41%,99.41%,0.59%,"2,724 flows (balanced)",Real-world viability
