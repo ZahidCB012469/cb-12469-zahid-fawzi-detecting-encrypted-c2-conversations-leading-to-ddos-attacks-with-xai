@@ -1,0 +1,47 @@
+.env
+.venv/
+__pycache__/
+.vscode/
+*.log
+# Auto-generated ignore for large files > 95MB
+pcaps/mirai34.pcap
+pcaps/extracted_features/linuxmirai_features.csv
+pcaps/detection+of+iot+botnet+attacks+n+baiot/Ecobee_Thermostat/mirai_attacks.rar
+pcaps/detection+of+iot+botnet+attacks+n+baiot/Ecobee_Thermostat/mirai_attacks/syn.csv
+pcaps/detection+of+iot+botnet+attacks+n+baiot/Ecobee_Thermostat/mirai_attacks/ack.csv
+pcaps/detection+of+iot+botnet+attacks+n+baiot/Ecobee_Thermostat/mirai_attacks/udpplain.csv
+pcaps/detection+of+iot+botnet+attacks+n+baiot/Ecobee_Thermostat/mirai_attacks/udp.csv
+pcaps/detection+of+iot+botnet+attacks+n+baiot/Danmini_Doorbell/gafgyt_attacks/combo.csv
+pcaps/detection+of+iot+botnet+attacks+n+baiot/Danmini_Doorbell/mirai_attacks.rar
+pcaps/detection+of+iot+botnet+attacks+n+baiot/Danmini_Doorbell/mirai_attacks/scan.csv
+pcaps/detection+of+iot+botnet+attacks+n+baiot/Danmini_Doorbell/mirai_attacks/syn.csv
+pcaps/detection+of+iot+botnet+attacks+n+baiot/Danmini_Doorbell/mirai_attacks/ack.csv
+pcaps/detection+of+iot+botnet+attacks+n+baiot/Danmini_Doorbell/mirai_attacks/udpplain.csv
+pcaps/detection+of+iot+botnet+attacks+n+baiot/Danmini_Doorbell/mirai_attacks/udp.csv
+pcaps/detection+of+iot+botnet+attacks+n+baiot/SimpleHome_XCS7_1003_WHT_Security_Camera/mirai_attacks.rar
+pcaps/detection+of+iot+botnet+attacks+n+baiot/SimpleHome_XCS7_1002_WHT_Security_Camera/mirai_attacks.rar
+pcaps/detection+of+iot+botnet+attacks+n+baiot/Philips_B120N10_Baby_Monitor/mirai_attacks.rar
+pcaps/detection+of+iot+botnet+attacks+n+baiot/Philips_B120N10_Baby_Monitor/benign_traffic.csv
+pcaps/detection+of+iot+botnet+attacks+n+baiot/Provision_PT_838_Security_Camera/mirai_attacks.rar
+pcaps/detection+of+iot+botnet+attacks+n+baiot/Provision_PT_838_Security_Camera/benign_traffic.csv
+pcaps/detection+of+iot+botnet+attacks+n+baiot/Provision_PT_737E_Security_Camera/mirai_attacks.rar
+pcaps/miraipcaps/mirai1.pcap
+pcaps/linuxmirai.pcap
+pcaps/iot23/amazon_echo_benign.pcap
+pcaps/encrypted_c2/encrypted_mirai1.pcap
+pcaps/encrypted_c2/encrypted_mirai34.pcap
+pcaps/nonmirai/Mirai-greeth_flood.pcap
+pcaps/nonmirai/Friday-WorkingHours.pcap
+pcaps/mcfp_labels/mirai33_conn.log.labeled
+pcaps/mcfp_labels/linuxmirai_conn.log.labeled
+pcaps/finalcsv/full_combined_c2_detection_dataset.csv
+pcaps/datasetcsv/friday_working_hours_encrypted_c2_detection_dataset.csv
+pcaps/datasetcsv/friday_working_hours_encrypted_c2_binary_classification.csv
+pcaps/datasetcsv/friday_working_hours_encrypted_c2_only_suspected.csv
+.venv/lib/python3.10/site-packages/xgboost/lib/libxgboost.so
+.venv/lib/python3.10/site-packages/nvidia/nccl/lib/libnccl.so.2
+.venv/lib/python3.10/site-packages/llvmlite/binding/libllvmlite.so
+labeled csv/MachineLearningCSV/MachineLearningCVE/Tuesday-WorkingHours.pcap_ISCX.csv
+labeled csv/MachineLearningCSV/MachineLearningCVE/Wednesday-workingHours.pcap_ISCX.csv
+labeled csv/MachineLearningCSV/MachineLearningCVE/Monday-WorkingHours.pcap_ISCX.csv
+labeled csv/MachineLearningCSV.zip
