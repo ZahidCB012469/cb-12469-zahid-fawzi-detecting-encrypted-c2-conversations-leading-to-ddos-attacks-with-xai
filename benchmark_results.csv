@@ -1,0 +1,4 @@
+approach,accuracy,cm,precision,recall,f1,fpr,latency_ms_per_flow,mem_mb_delta
+simulation,0.9817518248175182,"[[274   0]
+ [ 10 264]]",1.0,0.9635036496350365,0.9814126394052045,0.0,,
+rf_beacon_resource,,,,,,,0.18538290623837383,0.125
